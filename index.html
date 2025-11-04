@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Triqui - Diseño UX/UI Moderno</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">🎮</div>
+            <h1>Triqui Moderno</h1>
+            <p class="subtitle">Demuestra tu estrategia contra la IA</p>
+        </header>
+
+        <!-- Scoreboard -->
+        <div class="scoreboard">
+            <div class="score-card player">
+                <div class="score-icon">👤</div>
+                <div class="score-label">Jugador</div>
+                <div class="score-value" id="playerScore">0</div>
+            </div>
+            <div class="score-card tie">
+                <div class="score-icon">🤝</div>
+                <div class="score-label">Empates</div>
+                <div class="score-value" id="tieScore">0</div>
+            </div>
+            <div class="score-card machine">
+                <div class="score-icon">🤖</div>
+                <div class="score-label">Máquina</div>
+                <div class="score-value" id="machineScore">0</div>
+            </div>
+        </div>
+
+        <!-- Status Message -->
+        <div class="status-message active" id="statusMessage">
+            <div class="status-icon" id="statusIcon">⚡</div>
+            <div class="status-text" id="statusText">¡Tu turno!</div>
+            <div class="status-subtext" id="statusSubtext">Elige una casilla para comenzar</div>
+        </div>
+
+        <!-- Game Board -->
+        <div class="board" id="board"></div>
+
+        <!-- Buttons -->
+        <div class="button-group">
+            <button class="btn btn-primary" id="resetBtn">
+                🔄 Nueva Partida
+            </button>
+            <button class="btn btn-secondary" id="clearScoreBtn">
+                🗑️ Limpiar Marcador
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
